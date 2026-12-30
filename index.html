@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b0e">
+<title>AI 行业情报月报 · Signal</title>
+<meta name="description" content="Signal 全球 AI 行业月报，追踪模型、智能体、芯片、资本、开源和监管的变化，附原始来源与研究方法。">
+<link rel="icon" href="assets/signal.svg">
+<link rel="preload" href="assets/globe.webp" as="image">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#summary">跳至核心摘要</a>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#cover" aria-label="Signal 返回封面"><img src="assets/signal.svg" alt="">Signal</a>
+  <nav aria-label="主要章节"></nav>
+  <div class="tools">
+   <button id="present" disabled><span data-icon="play"></span>演示模式</button>
+   <button class="square" id="menu" aria-label="章节目录" disabled><span data-icon="menu"></span></button>
+  </div>
+ </div>
+ <div class="progress" role="progressbar" aria-label="阅读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+</header>
+<main id="report"><p class="wrap loading" role="status">正在加载月报…</p></main>
+<noscript>请启用 JavaScript 以阅读月报。</noscript>
+<dialog id="contents" aria-labelledby="contentsTitle">
+ <div class="dialogBar"><h2 id="contentsTitle">章节目录</h2><button class="square" aria-label="关闭目录" data-close><span data-icon="close"></span></button></div>
+ <nav aria-label="全部章节"></nav>
+</dialog>
+<dialog id="deck" aria-label="月报演示">
+ <div class="deckBar wrap"><div class="brand"><img src="assets/signal.svg" alt="">Signal</div><button data-close><span data-icon="close"></span>退出演示</button></div>
+ <div class="stage" tabindex="0" role="region" aria-label="当前演示页"><div id="slide" class="wrap"></div></div>
+ <div class="wrap deckBar bottom"><span id="counter" aria-live="polite"></span><div class="slideMeter"><i></i></div>
+ <button id="prev" class="square" aria-label="上一页"><span data-icon="left"></span></button><button id="next" class="square" aria-label="下一页"><span data-icon="right"></span></button></div>
+</dialog>
+</body></html>

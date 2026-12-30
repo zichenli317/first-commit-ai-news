@@ -1,0 +1,810 @@
+{
+  "edition": "2026.12",
+  "start": "2026-11-24",
+  "end": "2026-12-23",
+  "updated": "2026-12-23T22:32:00+08:00",
+  "zone": "Asia/Shanghai",
+  "theme": "长任务智能体、推理算力与监管边界",
+  "weights": {
+    "行业影响": 30,
+    "技术创新": 25,
+    "商业经济": 20,
+    "长期战略": 15,
+    "社会监管": 10
+  },
+  "categories": [
+    "前沿模型",
+    "开源生态",
+    "商业资本",
+    "芯片算力",
+    "编程工具",
+    "政策安全"
+  ],
+  "events": [
+    {
+      "id": "astra",
+      "date": "2026-12-11",
+      "category": "前沿模型",
+      "org": "OpenAI",
+      "title": "GPT-6.3 Astra 引入持续模式，单次任务可运行数小时",
+      "summary": "OpenAI 发布 GPT-6.3 Astra，向 ChatGPT 和 Codex 推出音视频理解能力，并在 Codex 与 Responses API 引入持续模式。",
+      "change": "据公司介绍，持续模式让模型在一次请求中反复尝试和修正，有时可工作超过一天。",
+      "impact": "团队可以委派更完整的工程任务，失败重试的成本和何时中止也更重要。",
+      "watch": "对照相同预算下的验收通过率，记录超时和人工接管次数。",
+      "status": "发布已确认 · 时长为企业声明",
+      "points": [
+        10,
+        9,
+        9,
+        9,
+        8
+      ],
+      "score": 92,
+      "reason": "模型、编程工具和接口同步更新，改变复杂任务的成本结构。",
+      "refs": [
+        "openai30",
+        "ai2"
+      ]
+    },
+    {
+      "id": "law",
+      "date": "2026-12-21",
+      "category": "政策安全",
+      "org": "美国国会",
+      "title": "美国国会通过芯片出口管制法案",
+      "summary": "继参议院通过后，美国众议院以 331 票赞成、零票反对通过《2026 年出口管制现代化法案》，法案送交总统。",
+      "change": "拟将先进芯片许可审查、远程访问限制和防走私措施纳入同一套立法。",
+      "impact": "云服务商可能需要同时核验硬件去向和算力使用者，跨境交付周期面临不确定性。",
+      "watch": "追踪总统处理结果、实施细则及盟友的设备出口口径。",
+      "status": "表决已确认 · 生效待核",
+      "points": [
+        10,
+        6,
+        10,
+        10,
+        10
+      ],
+      "score": 90,
+      "reason": "覆盖芯片、设备和云访问，可能改变多个市场的供应路径。",
+      "refs": [
+        "us",
+        "verge8"
+      ]
+    },
+    {
+      "id": "nv",
+      "date": "2026-12-01",
+      "category": "芯片算力",
+      "org": "NVIDIA / Cerebras",
+      "title": "英伟达与 Cerebras 分担推理的两个阶段",
+      "summary": "两家公司宣布多年合作。首套方案由 GB300 NVL72 处理输入，CS-3 生成后续词元，NVIDIA Dynamo 负责协调。",
+      "change": "将读取长提示和逐步生成拆给两类硬件，让不同阶段分别优化。",
+      "impact": "跨设备传输可能抵消部分加速，采购方需要看整条服务链的成本。",
+      "watch": "观察客户环境的首字等待时间、持续生成速度和单位电耗。",
+      "status": "合作已确认 · 效益待验证",
+      "points": [
+        9,
+        9,
+        9,
+        10,
+        6
+      ],
+      "score": 89,
+      "reason": "改变推理系统的硬件组合，影响机架、软件和采购策略。",
+      "refs": [
+        "nv",
+        "nv2"
+      ]
+    },
+    {
+      "id": "voyager",
+      "date": "2026-12-21",
+      "category": "前沿模型",
+      "org": "OpenAI / GitHub",
+      "title": "OpenAI 通过 Voyager 有限开放 GPT-Ada",
+      "summary": "OpenAI 启动 Voyager，邀请企业和研究团队用尚未全面发布的模型处理难题。首款模型为 GPT-Ada。",
+      "change": "GitHub 同日为少数 Copilot 客户提供私有预览，强调长时间编程和多智能体协作。",
+      "impact": "早期客户可以用真实任务试验能力，但受邀项目的结果难以代表一般用户。",
+      "watch": "确认后续准入、定价、成果归属及独立复测条件。",
+      "status": "计划已公布 · 受限预览",
+      "points": [
+        9,
+        9,
+        8,
+        9,
+        8
+      ],
+      "score": 87,
+      "reason": "把前沿模型的试验提前到企业和科研工作流，覆盖范围仍有限。",
+      "refs": [
+        "openai3",
+        "tech11",
+        "github5"
+      ]
+    },
+    {
+      "id": "qwen",
+      "date": "2026-12-04",
+      "category": "开源生态",
+      "org": "阿里巴巴 / Qwen",
+      "title": "千问开放 Qwen4-35B-A3B 多模态权重",
+      "summary": "千问团队按 Apache 2.0 许可发布模型权重，支持文本、图片和视频输入，标称上下文窗口达 100 万词元。",
+      "change": "混合专家架构配合分层嵌入，Hugging Face 同步介绍了 Transformers、llama.cpp 等工具的适配。",
+      "impact": "开发者可以自行部署长文档和视频应用，但实际显存开销取决于量化与上下文长度。",
+      "watch": "查看不同硬件的长上下文准确率、峰值显存和首次响应时间。",
+      "status": "权重与许可已核验",
+      "points": [
+        9,
+        9,
+        8,
+        9,
+        7
+      ],
+      "score": 86,
+      "reason": "较宽松的许可和工具支持扩大了本地多模态部署的选择。",
+      "refs": [
+        "qwen",
+        "hf23",
+        "qw2"
+      ]
+    },
+    {
+      "id": "claude",
+      "date": "2026-12-21",
+      "category": "编程工具",
+      "org": "Anthropic / GitHub",
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 上线 Copilot",
+      "summary": "Anthropic 更新两款模型。GitHub 同日宣布向符合套餐条件的 Copilot 用户正式提供，两者均面向编程和多步任务。",
+      "change": "GitHub 说明 Opus 5.6 默认需要保留数据以运行安全分类器，部分企业客户可采用零保留方案。",
+      "impact": "升级开发工具也涉及代码处理条款，企业可能按仓库敏感程度选择模型。",
+      "watch": "关注企业管理员策略、数据保留例外及真实仓库的改动通过率。",
+      "status": "发布与接入已确认",
+      "points": [
+        9,
+        8,
+        9,
+        8,
+        8
+      ],
+      "score": 85,
+      "reason": "进入主流开发工具，兼有工程效率和企业数据管理影响。",
+      "refs": [
+        "github3",
+        "tech9"
+      ]
+    },
+    {
+      "id": "oversight",
+      "date": "2026-12-21",
+      "category": "政策安全",
+      "org": "Google DeepMind",
+      "title": "Google 在智能体执行动作前加入安全检查",
+      "summary": "DeepMind 披露实时监督方案，称已在 Antigravity 自动模式和 Gemini 应用代码执行场景开始小范围推出。",
+      "change": "系统结合规则、现有安全工具与模型判断，对高风险操作暂停、要求审批或阻止执行。",
+      "impact": "审批可以缩小误操作范围，过多误报也可能让人习惯性放行。",
+      "watch": "核对独立评估中的误拦率、审批负担与新增延迟。",
+      "status": "企业披露 · 初期部署",
+      "points": [
+        8,
+        9,
+        7,
+        9,
+        10
+      ],
+      "score": 84,
+      "reason": "检查点深入工具执行层，可影响多类智能体的风险管理。",
+      "refs": [
+        "deepmind0",
+        "safety"
+      ]
+    },
+    {
+      "id": "live",
+      "date": "2026-12-16",
+      "category": "前沿模型",
+      "org": "Google DeepMind",
+      "title": "Gemini Live Duplex 1 支持边听边说",
+      "summary": "Google 同时介绍 Gemini Live 1 与 Live Duplex 1。两者可在 AI Studio 试用，后者能同时处理画面、接收语音和回应。",
+      "change": "全双工模型允许用户在回答中打断或补充信息，减少等待轮次交接的需要。",
+      "impact": "实时教学和远程协助可能更自然，持续采集音视频也提高了隐私要求。",
+      "watch": "复测嘈杂环境中的打断成功率、误响应和长会话延迟。",
+      "status": "发布已确认 · 体验待复测",
+      "points": [
+        8,
+        9,
+        8,
+        8,
+        8
+      ],
+      "score": 83,
+      "reason": "交互机制影响多个应用场景，实际性能仍需跨设备检验。",
+      "refs": [
+        "live",
+        "g2"
+      ]
+    },
+    {
+      "id": "mu",
+      "date": "2026-12-17",
+      "category": "芯片算力",
+      "org": "Micron",
+      "title": "美光单季营收升至 636.13 亿美元",
+      "summary": "美光披露截至 12 月 3 日的 2027 财年第一季度业绩，全公司营收为 636.13 亿美元，上季为 542.29 亿美元。",
+      "change": "公司将增长与 AI 相关需求联系起来。财报同时覆盖其他存储业务，无法从总额直接分离 AI 贡献。",
+      "impact": "存储投资可能随数据中心需求增长，出口限制和终端需求波动也会影响扩产回报。",
+      "watch": "核对下一次指引中的产品组合、先进封装投资和客户库存。",
+      "status": "财报已核验 · 归因为企业判断",
+      "points": [
+        9,
+        6,
+        10,
+        9,
+        6
+      ],
+      "score": 82,
+      "reason": "存储属于关键投入，财务披露提供了可比的供应商经营数据。",
+      "refs": [
+        "mu",
+        "mu2"
+      ]
+    },
+    {
+      "id": "mistral",
+      "date": "2026-12-17",
+      "category": "开源生态",
+      "org": "Mistral AI / NVIDIA",
+      "title": "Mistral 5 Nano 与 Flash 开放预览",
+      "summary": "法国公司 Mistral 公布与 NVIDIA 合作开发的两款模型，提供可下载权重和托管调用。",
+      "change": "两款模型采用修改自 MIT 的 Mistral Ecosystem Open-Weight 5 许可，部分商业用途附带条件。",
+      "impact": "企业评估自托管成本时还要考虑授权和运维费用，跨模型比较需要统一口径。",
+      "watch": "跟踪正式版本许可、量化支持和相同负载下的吞吐量。",
+      "status": "预览与许可已确认",
+      "points": [
+        8,
+        8,
+        8,
+        9,
+        7
+      ],
+      "score": 81,
+      "reason": "欧洲团队增加了开放权重选项，授权差异影响规模部署。",
+      "refs": [
+        "mi",
+        "mi2"
+      ]
+    },
+    {
+      "id": "physics",
+      "date": "2026-12-18",
+      "category": "前沿模型",
+      "org": "De Luca、Silverstein、Torroba / OpenAI",
+      "title": "物理学家用 GPT-Ada 辅助构建宇宙学模型",
+      "summary": "三位研究者向 arXiv 提交预印本，提出 M 理论中的一个德西特模型。OpenAI 在 12 月 21 日披露参与研究的模型为 GPT-Ada。",
+      "change": "作者描述了如何引导模型估计残余力等关键量，再用手工推导检查结果。",
+      "impact": "AI 可能缩短理论候选方案的探索过程，结论依然需要独立检验，也没有提供对真实宇宙的新观测证据。",
+      "watch": "关注同行评议、独立复算与假设变化下的稳健性。",
+      "status": "预印本 · 尚待同行检验",
+      "points": [
+        8,
+        10,
+        5,
+        9,
+        7
+      ],
+      "score": 80,
+      "reason": "科研工作方式值得重视，学术结论和商业应用仍有不确定性。",
+      "refs": [
+        "paper",
+        "openai4"
+      ]
+    },
+    {
+      "id": "sap",
+      "date": "2026-12-22",
+      "category": "商业资本",
+      "org": "SAP / Pigment",
+      "title": "SAP 就收购 Pigment 展开独家洽谈",
+      "summary": "SAP 和法国企业规划平台 Pigment 宣布进入独家谈判。双方未披露交易条款，仍需员工代表机构协商及监管批准等程序。",
+      "change": "SAP 希望把 AI 规划与企业运营系统相连。Axios 报道估价约 30 亿美元，双方未确认这一数字。",
+      "impact": "预算和预测工具若与执行系统整合，软件厂商可能争夺更完整的决策流程。",
+      "watch": "跟踪正式协议、审批条件和原有客户的数据迁移选择。",
+      "status": "洽谈已确认 · 估值为媒体报道",
+      "points": [
+        8,
+        6,
+        9,
+        9,
+        7
+      ],
+      "score": 78,
+      "reason": "涉及核心企业软件整合，交易仍处前期。",
+      "refs": [
+        "sap",
+        "sap2"
+      ]
+    },
+    {
+      "id": "adoption",
+      "date": "2026-12-15",
+      "category": "商业资本",
+      "org": "OpenAI",
+      "title": "企业客户之间的 AI 用量差距扩大",
+      "summary": "OpenAI 报告称，企业样本中高用量组与典型组的人均输出词元之比，从 5 月的 4.9 倍扩大至 11 月的 8.1 倍。",
+      "change": "按每月每活跃用户输出量排序，比较前 10% 与第 45 至 55 百分位的 ChatGPT Enterprise 组织。",
+      "impact": "用量分化可能反映流程整合程度，也可能来自任务结构或重复调用，不能直接推算生产率。",
+      "watch": "对照同类岗位的交付周期、返工和单个合格成果的支出。",
+      "status": "平台自有样本 · 单一来源",
+      "points": [
+        8,
+        6,
+        9,
+        8,
+        8
+      ],
+      "score": 77,
+      "reason": "企业部署差异关系采购与培训，单一平台限制了外推。",
+      "refs": [
+        "openai21"
+      ]
+    },
+    {
+      "id": "ora",
+      "date": "2026-12-02",
+      "category": "商业资本",
+      "org": "Ora / Index Ventures / Sequoia / Bessemer",
+      "title": "Ora 披露两轮融资合计 7,500 万美元",
+      "summary": "Ora 首次公开业务，披露由 Index Ventures 与红杉领投的种子轮及 Bessemer 领投的 A 轮融资。金额为两轮合计。",
+      "change": "产品检测智能体在哪些网页步骤遇阻，帮助网站调整现有服务并监测任务完成情况。",
+      "impact": "商户可能需要同时维护人类界面和机器可用的交易路径。",
+      "watch": "查看合作网站的真实成交完成率、授权撤销和争议处理。",
+      "status": "融资披露已交叉核验",
+      "points": [
+        7,
+        8,
+        8,
+        8,
+        6
+      ],
+      "score": 75,
+      "reason": "融资验证了网站适配需求受到资本关注，长期付费意愿仍待观察。",
+      "refs": [
+        "ora2",
+        "ora"
+      ]
+    },
+    {
+      "id": "hub",
+      "date": "2026-11-30",
+      "category": "开源生态",
+      "org": "Hugging Face",
+      "title": "Hugging Face 披露公开模型超过 300 万个",
+      "summary": "Hugging Face 发布秋季生态报告，称平台已托管超过 300 万个公开模型，并记录机器人数据集快速增长。",
+      "change": "按该平台的任务类别统计，机器人在数据集数量上的排名从 2022 年约 50 类中的第 40 位升至 2026 年第 2 位。",
+      "impact": "评测、版本溯源和许可筛选的需求上升。公开仓库数量包含衍生版本，不能当作独立基础模型数量。",
+      "watch": "跟踪数据集使用量、可复现实验以及许可证的完整性。",
+      "status": "平台统计 · 单一来源",
+      "points": [
+        8,
+        6,
+        7,
+        9,
+        7
+      ],
+      "score": 74,
+      "reason": "为开发者观察供给结构提供了依据，数量无法反映模型质量。",
+      "refs": [
+        "hf26"
+      ]
+    }
+  ],
+  "sources": {
+    "hf26": {
+      "publisher": "Hugging Face",
+      "title": "秋季开放生态报告",
+      "type": "平台统计",
+      "published": "2026-11-30",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    },
+    "nv": {
+      "publisher": "NVIDIA",
+      "title": "与 Cerebras 分工推理的架构",
+      "type": "企业公告",
+      "published": "2026-12-01",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    },
+    "nv2": {
+      "publisher": "Reuters · Investing.com",
+      "title": "两家芯片公司的多年合作",
+      "type": "媒体",
+      "published": "2026-12-01",
+      "url": "https://www.investing.com/news/stock-market-news/cerebras-shares-jump-on-nvidia-tieup-to-speed-up-ai-agents-5058684"
+    },
+    "ora": {
+      "publisher": "TechCrunch",
+      "title": "两轮融资及网站改造方式",
+      "type": "媒体",
+      "published": "2026-12-02",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    "ora2": {
+      "publisher": "Index Ventures",
+      "title": "投资方披露融资构成",
+      "type": "投资方",
+      "published": "2026-12-02",
+      "url": "https://www.indexventures.com/perspectives/building-the-infrastructure-for-the-agentic-web-our-investment-in-ora/"
+    },
+    "qwen": {
+      "publisher": "Qwen · Hugging Face",
+      "title": "模型卡与 Apache 2.0 许可",
+      "type": "模型卡",
+      "published": null,
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    "hf23": {
+      "publisher": "Hugging Face",
+      "title": "多模态架构与框架适配",
+      "type": "技术说明",
+      "published": "2026-12-04",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    "qw2": {
+      "publisher": "IT之家",
+      "title": "阿里宣布开放模型权重",
+      "type": "媒体",
+      "published": "2026-12-04",
+      "url": "https://www.ithome.com/1/036/777.htm"
+    },
+    "openai30": {
+      "publisher": "OpenAI",
+      "title": "GPT-6.3 Astra 发布及持续模式",
+      "type": "企业公告",
+      "published": "2026-12-11",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    "ai2": {
+      "publisher": "Tom’s Guide",
+      "title": "多模态能力与隐私风险",
+      "type": "媒体",
+      "published": "2026-12-18",
+      "url": "https://www.tomsguide.com/ai/chatgpt/openai-admits-new-gpt-6-3-astra-continues-more-often-when-it-is-expected-to-stop-and-chatgpt-can-reportedly-read-shredded-documents-and-guess-phone-pins"
+    },
+    "openai21": {
+      "publisher": "OpenAI",
+      "title": "企业客户使用量分位比较",
+      "type": "企业研究",
+      "published": "2026-12-15",
+      "url": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    "live": {
+      "publisher": "Google",
+      "title": "Gemini Live 系列发布",
+      "type": "企业公告",
+      "published": "2026-12-16",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    "g2": {
+      "publisher": "TestingCatalog",
+      "title": "AI Studio 与接口可用范围",
+      "type": "技术媒体",
+      "published": "2026-12-16",
+      "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    "mu": {
+      "publisher": "Micron",
+      "title": "2027 财年第一季度业绩",
+      "type": "财务披露",
+      "published": "2026-12-17",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+    },
+    "mu2": {
+      "publisher": "Reuters · Investing.com",
+      "title": "美光需求与出口风险",
+      "type": "媒体",
+      "published": "2026-12-17",
+      "url": "https://ca.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5019736"
+    },
+    "mi": {
+      "publisher": "Mistral AI",
+      "title": "两款预览模型与授权条件",
+      "type": "企业公告",
+      "published": "2026-12-17",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    "mi2": {
+      "publisher": "TechCrunch",
+      "title": "Mistral 发布开放权重模型",
+      "type": "媒体",
+      "published": "2026-12-17",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    "paper": {
+      "publisher": "De Luca 等 · arXiv",
+      "title": "M 理论中的德西特模型，v1",
+      "type": "预印本",
+      "published": "2026-12-18",
+      "url": "https://arxiv.org/abs/2612.30255"
+    },
+    "openai4": {
+      "publisher": "OpenAI",
+      "title": "GPT-Ada 在理论物理研究中的角色",
+      "type": "企业研究",
+      "published": "2026-12-21",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    "tech9": {
+      "publisher": "TechCrunch",
+      "title": "Claude 5.6 发布与三维建模能力",
+      "type": "媒体",
+      "published": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    "github3": {
+      "publisher": "GitHub",
+      "title": "两款 Claude 模型的可用范围与数据保留",
+      "type": "产品日志",
+      "published": "2026-12-21",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+    },
+    "openai3": {
+      "publisher": "OpenAI",
+      "title": "Voyager 合作计划",
+      "type": "企业公告",
+      "published": "2026-12-21",
+      "url": "https://openai.com/index/voyager"
+    },
+    "tech11": {
+      "publisher": "TechCrunch",
+      "title": "GPT-Ada 合作项目的准入方式",
+      "type": "媒体",
+      "published": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    "github5": {
+      "publisher": "GitHub",
+      "title": "Copilot 的 GPT-Ada 受限预览",
+      "type": "产品日志",
+      "published": "2026-12-21",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+    },
+    "us": {
+      "publisher": "美国众议院外交事务委员会",
+      "title": "表决结果与法案条款",
+      "type": "官方记录",
+      "published": "2026-12-21",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+    },
+    "verge8": {
+      "publisher": "The Verge",
+      "title": "法案送交总统的立法进度",
+      "type": "媒体",
+      "published": "2026-12-21",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    "sap": {
+      "publisher": "SAP",
+      "title": "独家洽谈及交易前置条件",
+      "type": "企业公告",
+      "published": "2026-12-22",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+    },
+    "sap2": {
+      "publisher": "Axios",
+      "title": "拟议交易的媒体估价",
+      "type": "媒体",
+      "published": "2026-12-22",
+      "url": "https://www.axios.com/2026/12/22/sap-pigment-erp"
+    },
+    "deepmind0": {
+      "publisher": "Google DeepMind",
+      "title": "智能体执行前的实时安全检查",
+      "type": "企业研究",
+      "published": "2026-12-21",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    "safety": {
+      "publisher": "Google DeepMind",
+      "title": "自主编程智能体监督机制",
+      "type": "技术报告署期",
+      "published": "2026-12-16",
+      "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf"
+    }
+  },
+  "summary": [
+    [
+      "模型开始接手更长的任务",
+      "GPT-6.3 Astra 引入持续模式，GPT-Ada 进入受限预览。一次任务可能跨越多个工作时段，评估也要算上重试和人工复核。",
+      [
+        "astra",
+        "voyager"
+      ]
+    ],
+    [
+      "推理成本改变硬件分工",
+      "英伟达与 Cerebras 把读取输入和生成输出交给不同硬件。美光财报则提供了观察存储需求的窗口。",
+      [
+        "nv",
+        "mu"
+      ]
+    ],
+    [
+      "谁能执行，谁来批准",
+      "从美国国会对算力访问的审查，到 Google 对智能体动作的检查，权限正在成为部署决策的一部分。",
+      [
+        "law",
+        "oversight"
+      ]
+    ]
+  ],
+  "features": [
+    {
+      "title": "长任务如何验收？",
+      "body": "持续模式延长了模型探索方案的时间。全双工模型则在说话时继续听，随时调整下一句。前者需要明确停止条件，后者要在打断后及时纠错，两者都需要过程记录。",
+      "notes": [
+        [
+          "工程任务",
+          "用同一代码库和时间预算，比较首次通过测试的比例。把失败的尝试也计入成本。"
+        ],
+        [
+          "科研任务",
+          "物理预印本给出了可供其他研究者检查的计算步骤。提交论文、同行认可与观测验证属于不同阶段。"
+        ]
+      ],
+      "refs": [
+        "astra",
+        "live",
+        "physics",
+        "voyager"
+      ]
+    },
+    {
+      "title": "用量增长能带来多少回报？",
+      "body": "美光披露的是已经实现的收入，Ora 披露的是两轮筹资合计，SAP 公布的是尚未完成的洽谈。三者分别反映供应商销售、投资意愿和软件整合方向，不能相加。",
+      "notes": [
+        [
+          "看采购",
+          "企业可以按部门试点，对照每份合格交付的模型、人员和返工成本。"
+        ]
+      ],
+      "chart": {
+        "title": "企业客户用量差距",
+        "unit": "×",
+        "max": 10,
+        "values": [
+          [
+            "2026 年 5 月",
+            4.9
+          ],
+          [
+            "2026 年 11 月",
+            8.1
+          ]
+        ],
+        "caption": "OpenAI · ChatGPT Enterprise 样本。按每活跃用户输出词元数比较前 10% 和中间 10% 的组织。用量不等于产出。",
+        "source": "openai21"
+      },
+      "refs": [
+        "mu",
+        "ora",
+        "sap",
+        "adoption"
+      ]
+    },
+    {
+      "title": "开放权重之后，还要看什么？",
+      "body": "千问与 Mistral 都提供可下载的模型。前者采用 Apache 2.0，后者使用带条件的许可。同一个“开放”标签下，部署和再分发的选择有差别。",
+      "notes": [
+        [
+          "选模型",
+          "先核对目标用途的许可，再实测长上下文占用和工具调用成功率。平台模型总数只能说明候选规模。"
+        ],
+        [
+          "接业务",
+          "Ora 从网站端减少智能体操作阻力。即使模型能够自托管，支付和账户变更仍需可靠授权。"
+        ]
+      ],
+      "refs": [
+        "qwen",
+        "mistral",
+        "hub",
+        "ora"
+      ]
+    },
+    {
+      "title": "把权限检查放到动作之前",
+      "body": "监管机构关心谁可以远程使用芯片，企业关心谁能处理代码，开发者关心谁能批准一次工具调用。三类问题需要在不同环节留存证据。",
+      "notes": [
+        [
+          "算力准入",
+          "美国国会已通过法案。采购评估应分别记录立法状态、适用地区和实施时间，避免提前套用拟议条款。"
+        ],
+        [
+          "应用授权",
+          "为高风险动作设置确认步骤，分别跟踪错误放行和误拦截。更换编程模型时，还应重新检查代码保留设置。"
+        ]
+      ],
+      "refs": [
+        "law",
+        "claude",
+        "oversight"
+      ]
+    }
+  ],
+  "trends": [
+    [
+      "单次任务的总成本成为采购指标",
+      "模型能自行重试，单次调用价格难以体现实际交付成本。",
+      "按词元采购的预算可能低估失败路径和复核工时。",
+      "在相同时间上限内，比较每项验收通过任务的总支出。",
+      [
+        "astra",
+        "voyager",
+        "adoption"
+      ]
+    ],
+    [
+      "推理系统按工作阶段分工",
+      "读取长输入和连续输出对计算和存储的要求不同。",
+      "异构系统可能提高利用率，也引入传输和调度开销。",
+      "关注实际并发负载下的等待时间、功耗与完整服务报价。",
+      [
+        "nv",
+        "mu"
+      ]
+    ],
+    [
+      "开放模型的竞争延伸到部署条件",
+      "可下载模型增多，许可、框架支持和内存预算开始左右选择。",
+      "适配成熟的模型更容易进入本地工作流，许可限制可能改变商业成本。",
+      "跟踪主流推理框架适配速度、商用条款和独立测试。",
+      [
+        "hub",
+        "qwen",
+        "mistral"
+      ]
+    ],
+    [
+      "智能体需要可撤销的授权",
+      "工作时间更长、可用工具更多，最初的同意未必覆盖后续每一步。",
+      "审批过密可能导致机械放行，审批过少则扩大错误影响。",
+      "观察企业能否按动作授权、及时中止任务并重建操作记录。",
+      [
+        "oversight",
+        "claude",
+        "ora"
+      ]
+    ]
+  ],
+  "watch": [
+    [
+      "芯片出口法案",
+      "跟踪总统处理结果和执行机构指引。若适用范围变化，重新核对跨境云访问和硬件交付计划。",
+      [
+        "law"
+      ]
+    ],
+    [
+      "长任务的可控性",
+      "观察 GPT-Ada 准入与第三方复测是否扩大。重点看用户发出停止指令后还会发生哪些操作。",
+      [
+        "voyager",
+        "astra"
+      ]
+    ],
+    [
+      "交易和商业条款",
+      "查阅 SAP 与 Pigment 是否签署正式协议。留意审批条件，避免把谈判估价写入已完成交易统计。",
+      [
+        "sap"
+      ]
+    ],
+    [
+      "开放模型的部署门槛",
+      "留意 Mistral 预览许可和千问量化工具变化。用同一组业务样本重测速度、显存和质量。",
+      [
+        "qwen",
+        "mistral"
+      ]
+    ]
+  ],
+  "limits": "样本偏向公开披露充分的机构和中英文资料。企业测试未经本站复现。社区证据不足以判断市场共识，未采纳传闻。评分是编辑判断，不能代表行业份额或投资回报。"
+}
